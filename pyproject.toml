@@ -1,0 +1,9 @@
+[project]
+name = "advent-of-code"
+version = "0.1.0"
+readme = "README.md"
+authors = [
+    { name = "William Jackson", email = "william@wxj.me" }
+]
+requires-python = ">=3.15"
+dependencies = []

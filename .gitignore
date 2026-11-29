@@ -1,3 +1,5 @@
 **/example.txt
+**/example2.txt
 **/input.txt
 __pycache__/
+.venv/
