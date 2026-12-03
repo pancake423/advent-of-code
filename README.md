@@ -29,4 +29,8 @@ Missing day 21 part 2 and day 24 part 2.
 
 ## 2025
 
-Solved days 1-9
+Solved days 1-11
+
+## 2026
+
+in progress :)
